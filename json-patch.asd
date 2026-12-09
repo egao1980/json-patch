@@ -1,7 +1,7 @@
 (defsystem "json-patch"
   :version "0.1.0"
   :description "RFC 6902 JSON Patch and RFC 6901 JSON Pointer"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ()
   :serial t
